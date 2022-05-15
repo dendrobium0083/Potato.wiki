@@ -5,6 +5,10 @@
 | 認証  | post  | /signin  |
 | ログアウト  | get  | /logout  |
 | プロフィール  | get  | /{login_id}  |
+| プロフィール（投稿）  | get  | /{login_id}/post  |
+| プロフィール（投稿返信）  | get  | /{login_id}/replies  |
+| プロフィール（メディア）  | get  | /{login_id}/media  |
+| プロフィール（いいね）  | get  | /{login_id}/good  |
 | 投稿検索  | get  | /post?q={検索文字列}  |
 | 投稿  | post  | /post  |
 | 投稿削除  | post  | /post/{post_id}/delete  |

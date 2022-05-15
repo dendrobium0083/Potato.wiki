@@ -3,12 +3,20 @@
 | Topページ  | get  | /  |
 |ユーザ登録  | post  | /signup  |
 | 認証  | post  | /signin  |
+| ログアウト  | get  | /logout  |
 | プロフィール  | get  | /{login_id}  |
 | 投稿検索  | get  | /post?q={検索文字列}  |
 | 投稿  | post  | /post  |
+| 投稿削除  | post  | /post/{post_id}/delete  |
 | 投稿いいね  | post  | /post/{post_id}/good  |
 | 投稿いいね一覧   | get  | /post/{post_id}/good  |
 | 投稿コメント  | post  | /post/{post_id}/comment  |
+| 投稿コメント削除  | post  | /post/{post_id}/comment/{commet_id}/delete  |
 | 投稿コメント返信  | post  | /post/{post_id}/comment/{commet_id}  |
 | 投稿コメントいいね  | post  | /post/{post_id}/comment/{commet_id}/good  |
-| 投稿コメントいいね一覧  | get  | /post/{post_id}/comment/{commet_id}/good  |
+| 投稿コメントいいね一覧  | post  | /post/{post_id}/comment/{commet_id}/good  |
+| プロフィール編集  | post  | /settings/profile  |
+| プロフィール編集（メールアドレス）  | post  | /settings/email  |
+| プロフィール編集（電話番号）  | post  | /settings/phone  |
+| プロフィール編集（性別）  | post  | /settings/gender  |
+| プロフィール編集（生年月日）  | post  | /settings/birthday  |

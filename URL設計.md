@@ -20,6 +20,7 @@
 | 投稿コメントいいね  | post  | /post/{post_id}/comment/{commet_id}/good  |
 | 投稿コメントいいね一覧  | post  | /post/{post_id}/comment/{commet_id}/good  |
 | プロフィール編集  | post  | /settings/profile  |
+| プロフィール編集（氏名）  | post  | /settings/name  |
 | プロフィール編集（メールアドレス）  | post  | /settings/email  |
 | プロフィール編集（電話番号）  | post  | /settings/phone  |
 | プロフィール編集（性別）  | post  | /settings/gender  |

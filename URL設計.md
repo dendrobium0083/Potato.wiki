@@ -24,6 +24,8 @@
 | プロフィール編集（電話番号）  | post  | /settings/phone  |
 | プロフィール編集（性別）  | post  | /settings/gender  |
 | プロフィール編集（生年月日）  | post  | /settings/birthday  |
+| プロフィール編集（プロフ画像）  | post  | /settings/profile_img  |
+| プロフィール編集（背景画像）  | post  | /settings/profile_background_img|
 | フォロー一覧  | get  | /following  |
 | フォロー登録/解除  | post  | /following  |
 | フォロワ一覧  | get  | /followers  |
